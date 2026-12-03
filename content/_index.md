@@ -4,7 +4,7 @@ toc: true
 cover: "img/field_searanch.jpg"
 ---
 
-**Instructor:** Philip Meyer | <philipmeyer@g.ucla.edu>
+**Instructor:** Philip Meyer | <philipmeyer@g.ucla.edu> | <philip@inter-modal.com>
 **Teaching Assistant:** Roxanne Harris | <alsoknownasrox@ucla.edu>
 **Location:** Broad Art Center Room 4230
 **Time:** Tues / Thurs 2 - 5

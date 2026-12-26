@@ -203,7 +203,7 @@ is not a valid condition for excusal.
 - 3 unexcused absences lower the final grade by a 2/3 letter (a B+ becomes a
   B-)
 - 4 unexcused absences lower the final grade by a full letter (a B+ becomes a
-  C)
+  C+)
 - 5+ unexcused absences lower the final grade to an F.
 
 **Total Absences** A total of 6 or more absences of any kind will result in an
